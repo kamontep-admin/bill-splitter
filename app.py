@@ -379,6 +379,63 @@ HTML_TEMPLATE = """
         .friend-amount { font-weight: 600; color: var(--primary-hover); }
 
         .hidden { display: none !important; }
+        /* Responsive สำหรับมือถือและหน้าจอขนาดเล็ก */
+        @media (max-width: 520px) {
+            body {
+                padding: 16px 10px;
+            }
+
+            .container {
+                padding: 20px 16px;
+                border-radius: 18px;
+            }
+
+            .header h1 {
+                font-size: 22px;
+            }
+
+            .header p {
+                font-size: 12.5px;
+            }
+
+            /* เปลี่ยนแถบ 4 โหมด เป็น 2x2 บนมือถือ กดง่ายขึ้น */
+            .mode-tabs {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 6px;
+            }
+
+            .tab-btn {
+                flex-direction: row;
+                justify-content: center;
+                padding: 10px 8px;
+                font-size: 13px;
+                gap: 6px;
+            }
+
+            .toggles-box {
+                grid-template-columns: 1fr;
+            }
+
+            .receipt-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+            }
+
+            .btn-copy {
+                width: 100%;
+                text-align: center;
+            }
+
+            .winner-name {
+                font-size: 20px;
+            }
+
+            .friend-item {
+                flex-wrap: wrap;
+                gap: 4px;
+            }
+        }
     </style>
 </head>
 <body>
